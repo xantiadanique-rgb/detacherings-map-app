@@ -1,0 +1,1 @@
+<PASTE index.tsx CONTENT HERE>

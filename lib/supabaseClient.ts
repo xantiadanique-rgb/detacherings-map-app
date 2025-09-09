@@ -1,0 +1,1 @@
+<PASTE supabaseClient.ts CONTENT HERE>

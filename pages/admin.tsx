@@ -1,0 +1,1 @@
+<PASTE admin.tsx CONTENT HERE>
